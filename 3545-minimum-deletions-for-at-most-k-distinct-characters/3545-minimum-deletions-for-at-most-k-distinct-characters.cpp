@@ -3,7 +3,7 @@ public:
     int minDeletion(string s, int k) {
         vector <int> hash(26,0);
         for (char i: s){
-            hash[int(i)-97]++;
+            hash[i-'a']++;
         }
         sort(hash.begin(),hash.end());
         int count = 0;
