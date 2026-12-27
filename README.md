@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3824-number-of-unique-xor-triplets-i](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3824-number-of-unique-xor-triplets-i) |
 | [3840-find-x-value-of-array-ii](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3840-find-x-value-of-array-ii) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
+| [3894-traffic-signal-color](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4245-count-commas-in-range](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/4245-count-commas-in-range) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/4258-construct-uniform-parity-array-ii) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3811-reverse-degree-of-a-string](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3811-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Matrix
 |  |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/nikhilnitian9973/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
